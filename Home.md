@@ -1,4 +1,4 @@
-``Welcome to the MockDataGeneration wiki!
+Links of the MockDataGeneration
 
 https://entityframeworkcore.com/providers-inmemory
 
